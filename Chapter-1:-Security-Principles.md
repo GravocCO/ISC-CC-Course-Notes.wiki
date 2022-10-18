@@ -1,4 +1,4 @@
-**Module 1: Understanding Security Concepts of Information Assurance**
+`**Module 1: Understanding Security Concepts of Information Assurance**`
 
 CIA Triad - Confidentiality, Integrity, and Availability 
 
@@ -17,4 +17,25 @@ Personally Identifiable Information (PII) - Term used to describe sensitive info
 Protected Health Information (PHI) - Another term used to described sensitive information under confidentiality. Pertains to data about an individuals' health status. 
 
 Classified/Proprietary Information - These two terms are used to describe sensitive information under confidentiality. Classified pertains to sensitive information owned and held by governing bodies and agencies. Proprietary pertains to sensitive information owned and held by private organizations such as businesses. 
+
+Authentication - Validates identity of rightful owners of accounts and/or data. Proves the users identification utilizing authentication. 
+
+Authentication methods generally utilize the following:
+
+1. Something you know: Passwords or paraphrases.
+2. Something you have: Tokens, memory cards, smart cards.
+3. Something you are: Biometrics, measurable characteristics. 
+
+Methods of Authentication: 
+
+1. Single-Factor Authentication (SFA)
+2. Multi-Factor Authentication (MFA)
+
+Non-Repudiation - Assurance that the sender of information is provided with proof of delivery and the recipient is provided with proof of the senders identity, so neither can later deny having processed the information. Insures someone is who they say they are. 
+
+Privacy - The right of an individual to control the distribution of information about themselves.
+
+General Data Protection regulation (GDPR) - European Union's privacy law with multinational implications. Applies to all organizations, foreign or domestic, doing business in the EU or any persons in the EU. 
+
+`**Module 2: Understanding the Risk Management Process**`
 
