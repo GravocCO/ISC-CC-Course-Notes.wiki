@@ -94,4 +94,52 @@ Security Controls - Physical, Technical, and Administrative mechanisms that act 
 
 ![Capture](https://user-images.githubusercontent.com/105885986/196570357-b16f7f99-760c-4fd6-aaf5-e5a7c06974d0.JPG)
 
+Physical Controls - Address process-based security needs using physical hardware devices. 
+
+Physical Control Examples: 
+
+1. Badge Readers
+2. Fences
+3. Cameras
+4. Alarm Systems
+5. Lighting
+6. Document and Equipment Disposal
+7. Regular Audits of Systems
+
+Technical Controls(Also called Logical Controls) - Security controls that computer systems and networks directly implement.
+
+Technical Control Examples: 
+
+1. Encryption
+2. Antivirus 
+3. Firewalls
+4. Intrusion Detection System
+5. Intrusion Prevention System
+
+Administrative Controls(Also called Managerial Controls) - Directives, guidelines, or advisories aimed at the people within an organization. They provide frameworks, constraints, and standards for human behavior to reduce intensity of exposure to risks. 
+
+Administrative Control Examples: 
+
+1. Training and Education
+2. Job Rotation
+3. Password Management Policies
+4. Bring Your Own Device Policies
+5. Incident Response Plans
+6. Personnel Management Controls
+
+Procedures - Detailed steps to complete a task that supports business policies.
+
+Policies - Put in place by executive management to provide guidance in all activities to ensure that the organization supports industry standards and regulations. 
+
+Standards - Used by governance teams to provide a framework to introduce policies and procedures in support of legislations that corporations can follow. 
+
+Regulations - Commonly issued in the form of laws, usually from the government, and typically carry financial penalties for noncompliance. 
+
+Health Insurance Portability and Accountability Act (HIPAA) of 1996 - Law that governs the use of protected health information (PHI) in the United States. Violation of HIPPA rule carries fines and/or imprisonment for both individuals and companies
+
+International Organization for Standardization (ISO) - Develops and publishes international standards on a variety of technical subjects, including information systems and information security. Standards may be purchased online for guidance. 
+
+National Institute of Standards and Technology (NIST) - United States agency under the Department of Commerce and publishes a variety of technical standards. Many of these standards are mandatory for government bodies, and recommended for and by industries worldwide. Free to download from the NIST website. 
+
+
 
