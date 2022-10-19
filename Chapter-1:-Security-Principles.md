@@ -39,3 +39,59 @@ General Data Protection regulation (GDPR) - European Union's privacy law with mu
 
 `**Module 2: Understanding the Risk Management Process**`
 
+Asset - Something of value that is in need of protection.
+
+Vulnerability - A gap or weakness in a system that weaken overall security efforts to secure that system. 
+
+Threat - Something or someone that aims to exploit a vulnerability to thwart or bypass protection efforts.
+
+Risk - Probability of exposure or loss resulting from an intentioned attack, unintentional action, or environmental factor.
+
+Threat Actor Classifications: 
+
+1. Insiders - Deliberate or accidental, people on the inside of an organization who pose a threat.
+2. Informal Outsiders - Planned and opportunistic actors who aim to exploit businesses for a variety of reasons. 
+3. Formal Entities - Non-political, such as business competitors.
+4. Intelligence or Information Gatherers
+5. Technology Entities - Such as bots and artificial intelligence. 
+
+Threat Vector - The means in which a threat actor carries out their objectives. 
+
+Probability - The likelihood of a potential vulnerability being exploited within the construct of the organization's threat environment. 
+
+Likelihood of Occurrence - A subjective analysis determined to calculate odds of a specific event happening. Often experts are referenced for a standardized approach to risk analysis. 
+
+Impact - The magnitude of harm or disruption a threat can have on an organization if a risk actualizes. 
+
+Risk Assessment - Process of identifying, estimating, and prioritizing risks to an organization's operations. 
+
+Risk Treatment - Making decisions to determine best actions to take to mitigate or minimize known risk vectors. 
+
+Risk Treatment types: 
+
+1. Risk Avoidance - Decision to attempt to eliminate the risk entirely. 
+2. Risk Acceptance - Decision to take no action to reduce the probability of a risk actualizing. Embracing the risk as a justified cost to the business. 
+3. Mitigation - Decision to take action to prevent or reduce the possibility of a risk event and its impact. 
+4. Transference - Practice of passing the risk to another party, who will accept the financial impact of the harm resulting from an actualized risk. 
+
+SOC - Security Operations Center
+
+CISO - Chief Information Security Officer 
+
+Qualitative Risk Analysis - Identifying risks using a pre-defined model, and aims to categorize threats based on their potential impact to the company. Generally quick and easy to perform, and provides a summarized overview to a company. 
+
+Quantitative Risk Analysis - Identifying risks using probabilistic estimates and costs, intended as an additional layer to qualitative risk analysis, and can reduce uncertainty. This model applies a numeric value to identified risks which establishes a criticality rating score. Generally requires many specialized tools, and is time consuming. 
+
+Risk Matrix - Scoring a risk vector based on it's probability and impact. 
+
+![Captudfre](https://user-images.githubusercontent.com/105885986/196568363-184bd772-37bf-429e-b99f-4890b93aaaf9.JPG)
+
+Risk Tolerance - A corporations appetite for risk, and is generally characterized by how much risk acceptance they have, and how strong (or weak) their mitigation, transference, and avoidance is. 
+
+`**Module 3: Understanding Security Controls**`
+
+Security Controls - Physical, Technical, and Administrative mechanisms that act as safeguards or countermeasures prescribed for an information system to protect the confidentiality, integrity, and availability of the system and its information. 
+
+![Capture](https://user-images.githubusercontent.com/105885986/196570357-b16f7f99-760c-4fd6-aaf5-e5a7c06974d0.JPG)
+
+
